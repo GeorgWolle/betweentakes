@@ -1,0 +1,15 @@
+# Between Takes
+
+Ein offener musikalischer Experimentierraum: Between Takes soll helfen,
+Übematerial in musikalisches Spiel und Improvisation zu übertragen.
+
+Das Projekt befindet sich in der Konzeptphase. Der erste Anwendungsfall
+konzentriert sich auf Jazzgitarre; andere Instrumente sind eine mögliche
+spätere Erweiterung.
+
+- [Projekt-Canvas](docs/canvas.md)
+- [Projektübersicht und Meilensteine](docs/roadmap.md)
+- [Erster Prototyp](docs/mvp.md)
+
+Open Source ist geplant. Die Lizenzen für Code und Inhalte sind noch nicht
+gewählt; bis dahin gelten die üblichen urheberrechtlichen Einschränkungen.
