@@ -10,6 +10,7 @@ spätere Erweiterung.
 - [Projekt-Canvas](docs/canvas.md)
 - [Projektübersicht und Meilensteine](docs/roadmap.md)
 - [Erster Prototyp](docs/mvp.md)
+- [Entwicklung und Pull Requests](docs/development.md)
 
 Open Source ist geplant. Die Lizenzen für Code und Inhalte sind noch nicht
 gewählt; bis dahin gelten die üblichen urheberrechtlichen Einschränkungen.
