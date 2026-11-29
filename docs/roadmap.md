@@ -3,9 +3,10 @@
 **Status:** Arbeitsentwurf. Reihenfolge und Umfang werden gemeinsam überprüft;
 die Dauer ist noch offen.
 
-Für die erste Woche (23.–29. November 2026) sind insgesamt etwa drei Stunden
-für Planung, Entwicklung und Üben vorgesehen. Ein funktionsfähiger
-Prototyp innerhalb dieser Zeit ist ein Ziel, aber keine Zusage.
+Für die erste Woche (30. November bis 6. Dezember 2026) sind insgesamt etwa drei Stunden
+für Planung, Entwicklung und Üben vorgesehen. Ziel ist, einen einfachen
+Prototyp mit einer Übekarte selbst auszuprobieren. Ob das innerhalb der
+verfügbaren Zeit gelingt, ist noch offen.
 
 ## Zusammenhänge
 

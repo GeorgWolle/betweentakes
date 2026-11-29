@@ -24,14 +24,16 @@ konkrete Ablauf soll ausprobiert und anhand des
 - Ein vorhandenes Metronom reicht zunächst; Audio, Tabulatur und
   Notensatz können bei Bedarf später ergänzt werden.
 - Geräte beim Üben: Laptop oder Desktop, Tablet und Smartphone. Eine
-  responsive Web-App bietet sich für den ersten Prototyp an.
+  responsive Vue-Web-App ist für den ersten Prototyp vorgesehen.
+- Zunächst kein Backend; Laravel und eine persistente Datenspeicherung
+  können bei Bedarf später hinzukommen.
 
 ## Noch offen
 
 - Konkrete Übungen, Harmoniegrundlage und Möglichkeiten zur Variation.
 - Konkrete Darstellung der Tonhöhen und Rhythmen sowie Art der
   Feedback-Erfassung.
-- Technischer Aufbau und konkrete Anforderungen an die Darstellung auf
-  unterschiedlichen Bildschirmgrößen.
+- Technischer Aufbau, konkrete Anforderungen an unterschiedliche
+  Bildschirmgrößen und Umgang mit Feedback ohne Backend.
 - Wie und wann dynamische KI-Unterstützung sinnvoll und bezahlbar ist.
 - Umfang und Kriterien für die Freigabe an externe Tester.
