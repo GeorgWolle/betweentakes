@@ -1,3 +1,5 @@
 /docs/budget.md
 /node_modules/
 /dist/
+
+.vite/
