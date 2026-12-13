@@ -2,6 +2,8 @@
 
 Ein offener musikalischer Experimentierraum: Between Takes soll helfen,
 Übematerial in musikalisches Spiel und Improvisation zu übertragen.
+Geplant sind konkrete Übevorschläge und Anregungen, die dabei helfen,
+gewohnte Muster zu verlassen und eigene musikalische Ideen zu entwickeln.
 
 Das Projekt befindet sich in der Konzeptphase. Der erste Anwendungsfall
 konzentriert sich auf Jazzgitarre; andere Instrumente sind eine mögliche
