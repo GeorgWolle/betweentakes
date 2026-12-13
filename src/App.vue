@@ -18,7 +18,7 @@
         <div class="card-top">
           <div>
             <p class="eyebrow card-label">ÜBEKARTE <span>/</span> PROTOTYP</p>
-            <h1 id="card-title">Upper Structures über Rhythm Changes</h1>
+            <h1 id="card-title">Upper Structures über Rhythm Changes?</h1>
             <p class="subtitle">Jazzgitarre · Bridge in B-Dur (international B♭)</p>
           </div>
           <span class="status">Entwurf zur fachlichen Prüfung</span>
