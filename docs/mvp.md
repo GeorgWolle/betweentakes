@@ -1,7 +1,8 @@
 # Erster Prototyp
 
-**Status:** Eine erste statische Übekarte ist als musikalischer Entwurf
-implementiert; die fachliche Prüfung steht aus.
+**Status:** Die erste statische Übekarte ist ein fachlich ungeprüfter
+Entwurf. Die Projektleitung beurteilt sie später mit Gitarre musikalisch
+und spieltechnisch; bis dahin gilt das Review nicht als bestanden.
 
 ## Ziel
 
@@ -14,14 +15,14 @@ konkrete Ablauf soll ausprobiert und anhand des
 ## Vereinbarter Start
 
 - Interaktiver Prototyp statt ausschließlich manueller Übetests.
-- Zunächst einige gemeinsam entwickelte und fachlich geprüfte Vorschläge;
-  keine externe KI-Anbindung für die dynamische Erzeugung.
+- Zunächst einige gemeinsam entwickelte Vorschläge, deren fachliche Prüfung
+  noch aussteht; keine externe KI-Anbindung für die dynamische Erzeugung.
 - Zuerst eigener Test, danach möglichst früh weitere Jazzgitarristen.
 - Feedback zu musikalischer Idee, Spielbarkeit, Transfer in die
   Improvisation und Verlassen gewohnter Muster mitdenken.
 - Erste Darstellungsform: eine Übekarte mit Ziel, kurzen Spielanweisungen,
   einem kleinen Beispiel mit Tonhöhen und Rhythmus sowie einer Aufgabe für
-  den Übergang in die Improvisation. Das Beispiel wird fachlich geprüft.
+  den Übergang in die Improvisation. Das Beispiel wird später fachlich geprüft.
 - Ein vorhandenes Metronom reicht zunächst; Audio, Tabulatur und
   Notensatz können bei Bedarf später ergänzt werden.
 - Geräte beim Üben: Laptop oder Desktop, Tablet und Smartphone. Eine
