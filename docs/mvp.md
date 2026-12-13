@@ -1,6 +1,6 @@
 # Erster Prototyp
 
-**Status:** Konzept in Arbeit, noch nicht implementiert.
+**Status:** Erste statische Übekarte als Entwurf implementiert; fachliche Prüfung ausstehend.
 
 ## Ziel
 
@@ -26,10 +26,32 @@ konkrete Ablauf soll ausprobiert und anhand des
 - Geräte beim Üben: Laptop oder Desktop, Tablet und Smartphone. Eine
   responsive Web-App bietet sich für den ersten Prototyp an.
 
+## Übekarten-Entwurf: Harmonie und Review
+
+Die Karte konzentriert sich auf eine mögliche achttaktige Bridge der Rhythm
+Changes in B-Dur (international B♭). Annahme im 4/4-Takt, je zwei Takte pro
+Akkord: | D7 | D7 | G7 | G7 | C7 | C7 | F7 | F7 |. Andere Changes und
+Substitutionen sind möglich; dies ist keine allgemeingültige Fassung.
+
+Über jedem Dominantseptakkord steht ein Dur-Dreiklang eine Ganztonstufe
+über dem Grundton: E über D7, A über G7, D über C7 und G über F7. Seine
+Töne ergeben jeweils 9, ♯11 und 13. Das Beispiel verwendet internationale
+Tonbezeichnungen und klingende Tonhöhen (B = deutsches H, B♭ = deutsches B;
+C4 = mittleres C). Die Oktaven beschreiben die klingenden Töne; die Gitarre
+klingt bei üblicher Notation eine Oktave tiefer als notiert.
+
+Vor einer fachlichen Freigabe prüfen:
+
+- Passt diese Bridge-Variante zum gewünschten Rhythm-Changes-Kontext?
+- Sind die durchgehenden ♯11-Färbungen und die Auflösung in die folgende
+  A-Sektion musikalisch sinnvoll?
+- Sind Lage, Tonumfang, Zählweise und Tempo auf der Gitarre praktikabel?
+- Unterstützen Beispiel und Improvisationsaufgabe einen hörbaren Transfer?
+
 ## Noch offen
 
-- Konkrete Übungen, Harmoniegrundlage und Möglichkeiten zur Variation.
-- Konkrete Darstellung der Tonhöhen und Rhythmen sowie Art der
+- Fachliche Prüfung und weitere Übungen, Harmonievarianten und Variationen.
+- Weiterentwicklung der Tonhöhen- und Rhythmusdarstellung sowie Art der
   Feedback-Erfassung.
 - Technischer Aufbau und konkrete Anforderungen an die Darstellung auf
   unterschiedlichen Bildschirmgrößen.
