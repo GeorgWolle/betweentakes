@@ -50,9 +50,9 @@ li p { margin: 0; color: #72786f; font-size: 14px; line-height: 1.6; }
 .example-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
 .example-heading h2 { margin-bottom: 0; }
 .example-tag { color: #84917f; font-size: 9px; font-weight: 750; letter-spacing: 0.11em; }
-.example-content { min-height: 100px; margin-top: 22px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; border: 1px dashed #d2dacf; color: #828c7f; }
-.example-mark { font-size: 28px; letter-spacing: 0.2em; line-height: 1; }
-.example-content p { margin: 8px 16px 0; font-size: 13px; line-height: 1.5; }
+.example-content { margin-top: 22px; padding: 16px; border: 1px dashed #d2dacf; color: #596657; }
+.example-content p { margin: 0 0 10px; font-size: 13px; line-height: 1.6; }
+.example-content p:last-child { margin-bottom: 0; }
 .improvisation { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; gap: 20px; margin-top: 24px; padding: 29px 30px; background: #f5eee7; border-radius: 3px; }
 .improvisation .section-number { color: #ad8877; }
 .improv-symbol { color: #ad8877; font-size: 27px; }
