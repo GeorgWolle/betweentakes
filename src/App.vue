@@ -104,7 +104,7 @@ watch(route, async (current) => {
       <article class="practice-card" aria-labelledby="card-title">
         <div class="card-content">
           <p class="card-label">BETWEEN TAKES <span>/</span> ÜBEKARTE 01</p>
-          <h1 id="card-title">{{ practice.title }}</h1>
+          <h1 id="card-title">Spiele die Arpeggios des A-Teils der Rhythm Changes (B♭, G7, Cm, F7) bis zur Septime.</h1>
           <p class="card-edition">JAZZGITARRE <span>·</span> PROTOTYP</p>
         </div>
       </article>
