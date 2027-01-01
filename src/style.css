@@ -80,16 +80,28 @@ h2 { margin: 14px 0; font-size: 25px; letter-spacing: -0.025em; }
 
 .project-heading, .issue-heading, .pull-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; }
 .project-heading h1 { margin-bottom: 12px; }
+.project-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.project-section { margin-top: 32px; }
 .refresh-button { padding: 10px 16px; border: 1px solid #d5dacd; border-radius: 3px; background: #fffefa; color: #435541; font: inherit; font-size: 13px; cursor: pointer; }
 .refresh-button:disabled { opacity: 0.6; cursor: wait; }
 .project-meta, .project-note { color: #72786f; font-size: 13px; line-height: 1.6; }
 .project > .project-meta { min-height: 21px; margin: 20px 0; }
 .project-error { color: #994738; font-size: 13px; line-height: 1.6; }
+.issue-form-card { margin-top: 24px; padding: 24px 32px; border: 1px solid #e7e5dd; border-radius: 5px; background: #fffefa; }
+.issue-form-card h2 { margin: 0; }
+.issue-form { display: grid; gap: 8px; }
+.issue-form label { margin-top: 8px; color: #435541; font-size: 13px; font-weight: 700; }
+.issue-form label span { color: #72786f; font-weight: 400; }
+.issue-form input, .issue-form textarea { width: 100%; padding: 10px; border: 1px solid #d5dacd; border-radius: 3px; background: #fff; color: #242a25; font: inherit; font-size: 14px; }
+.issue-form textarea { resize: vertical; }
+.issue-form button { margin-top: 8px; }
 .issue-list { display: grid; gap: 16px; }
 .issue-card { min-width: 0; padding: 28px 32px; border: 1px solid #e7e5dd; border-radius: 5px; background: #fffefa; }
 .issue-heading h2 { margin: 10px 0 4px; font-size: 24px; }
 .issue-heading h2 a, .pull-heading a { text-decoration-color: #b6bcae; text-underline-offset: 3px; }
 .issue-heading .project-meta { margin: 0; }
+.issue-action { margin-top: 20px; }
+.issue-action .project-meta, .issue-action .project-error { margin-bottom: 0; }
 .pulls { margin-top: 24px; padding-top: 16px; border-top: 1px solid #eae9e1; }
 .pulls h3 { margin: 0 0 12px; color: #596657; font-size: 12px; letter-spacing: 0.05em; }
 .pull-list, .file-list { list-style: none; margin: 0; padding: 0; }
@@ -119,7 +131,7 @@ h2 { margin: 14px 0; font-size: 25px; letter-spacing: -0.025em; }
   .example, .improvisation { padding: 24px 20px; }
   .example-bars li { grid-template-columns: 1fr; }
   .project-heading { flex-wrap: wrap; }
-  .issue-card { padding: 24px 20px; }
+  .issue-card, .issue-form-card { padding: 24px 20px; }
   .issue-heading, .pull-heading { flex-wrap: wrap; gap: 10px; }
 }
 

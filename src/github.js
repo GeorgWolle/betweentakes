@@ -1,11 +1,35 @@
 const repository = 'https://api.github.com/repos/GeorgWolle/betweentakes'
+let useLocalFallback = false
+
+export function isCopilotAccount(login) {
+  return ['copilot', 'copilot-swe-agent', 'copilot-swe-agent[bot]'].includes(login?.toLowerCase())
+}
 
 async function request(url) {
-  const response = await fetch(url, { headers: { Accept: 'application/vnd.github+json' } })
-  if (!response.ok) {
-    if (response.status === 403 || response.status === 429) {
-      throw new Error('GitHub hat die Anfrage abgelehnt oder das Abfragelimit erreicht. Bitte später erneut versuchen.')
+  let response
+  if (!useLocalFallback) {
+    response = await fetch(url, { headers: { Accept: 'application/vnd.github+json' } })
+    if (response.status === 403 || response.status === 429) useLocalFallback = true
+  }
+  if (useLocalFallback) {
+    const target = new URL(url)
+    try {
+      response = await fetch(`/api/github${target.pathname.replace('/repos/GeorgWolle/betweentakes', '')}${target.search}`)
+    } catch (error) {
+      useLocalFallback = false
+      throw new Error(`GitHub-API-Limit erreicht; lokaler Abruf fehlgeschlagen: ${error.message}`)
     }
+    if (!response.headers.get('content-type')?.includes('application/json')) {
+      useLocalFallback = false
+      throw new Error('GitHub-API-Limit erreicht und der lokale gh-Dienst ist nicht verfügbar.')
+    }
+    if (!response.ok) {
+      const error = await response.json()
+      useLocalFallback = false
+      throw new Error(`GitHub-API-Limit erreicht; lokaler Abruf fehlgeschlagen: ${error.message}`)
+    }
+  }
+  if (!response.ok) {
     throw new Error(`GitHub-Anfrage fehlgeschlagen (HTTP ${response.status}).`)
   }
   return response.json()
@@ -26,19 +50,31 @@ export async function getOpenIssues() {
   return issues.filter((issue) => !issue.pull_request)
 }
 
-export async function getRelatedPullRequests(issueNumber) {
+export async function getOpenPullRequests() {
+  return getAllPages(`${repository}/pulls?state=open`)
+}
+
+export async function getIssueActivity(issueNumber) {
   const events = await getAllPages(`${repository}/issues/${issueNumber}/timeline`)
   const numbers = new Set()
+  let copilotWasAssigned = false
   for (const event of events) {
+    if (event.event === 'assigned' && isCopilotAccount(event.assignee?.login)) {
+      copilotWasAssigned = true
+    }
     const source = event.source?.issue
     if (event.event === 'cross-referenced' && source?.pull_request && source.repository_url === repository) {
       numbers.add(source.number)
+      if (isCopilotAccount(source.performed_via_github_app?.slug) ||
+          source.assignees?.some((assignee) => isCopilotAccount(assignee.login))) {
+        copilotWasAssigned = true
+      }
     }
     if (event.event === 'connected' && event.subject?.type === 'pull_request' && event.subject.repository?.url === repository) {
       numbers.add(event.subject.number)
     }
   }
-  return [...numbers]
+  return { pullNumbers: [...numbers], copilotWasAssigned }
 }
 
 export async function getPullRequest(number) {
