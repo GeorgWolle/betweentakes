@@ -22,7 +22,9 @@ a { color: inherit; }
 .wordmark { display: flex; align-items: center; gap: 12px; font-size: 15px; font-weight: 750; letter-spacing: -0.04em; text-decoration: none; }
 .wordmark-symbol { font-family: Georgia, serif; font-size: 30px; font-weight: 700; line-height: 1; letter-spacing: -0.1em; }
 .wordmark-symbol span { color: #a76b50; }
-.header-label { color: #7d827a; font-size: 12px; }
+.site-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 12px 24px; font-size: 13px; }
+.site-nav a { color: #72786f; text-decoration: none; }
+.site-nav a[aria-current="page"] { color: #242a25; font-weight: 700; }
 .main { width: min(100% - 48px, 1050px); margin: 0 auto; padding: 52px 0 40px; }
 .intro { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 22px; }
 .eyebrow, .section-number { margin: 0; font-size: 10px; font-weight: 750; letter-spacing: 0.13em; }
@@ -42,10 +44,10 @@ h1 { margin: 17px 0 10px; font-size: clamp(36px, 5vw, 52px); letter-spacing: -0.
 .section-number { color: #899487; }
 h2 { margin: 14px 0; font-size: 25px; letter-spacing: -0.025em; }
 .goal > p:last-child, .improvisation > div > p:last-child { margin: 0; color: #72786f; font-size: 14px; line-height: 1.7; }
-ol { list-style: none; margin: 18px 0 0; padding: 0; }
-li { display: flex; gap: 15px; align-items: baseline; margin-top: 12px; }
-li span { color: #a7afa1; font-size: 10px; font-weight: 700; }
-li p { margin: 0; color: #72786f; font-size: 14px; line-height: 1.6; }
+.instructions ol { list-style: none; margin: 18px 0 0; padding: 0; }
+.instructions li { display: flex; gap: 15px; align-items: baseline; margin-top: 12px; }
+.instructions li span { color: #a7afa1; font-size: 10px; font-weight: 700; }
+.instructions li p { margin: 0; color: #72786f; font-size: 14px; line-height: 1.6; }
 .example { grid-column: 1 / -1; padding: 28px 30px; background: #f6f7f1; border: 1px solid #e9ede3; border-radius: 3px; }
 .example-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
 .example-heading h2 { margin-bottom: 0; }
@@ -63,10 +65,26 @@ li p { margin: 0; color: #72786f; font-size: 14px; line-height: 1.6; }
 .page-footer p:first-child { font-size: 9px; font-weight: 700; letter-spacing: 0.1em; }
 .page-footer span { padding: 0 3px; }
 
+.documentation { display: grid; grid-template-columns: 220px minmax(0, 1fr); align-items: start; gap: 32px; }
+.document-nav { display: flex; flex-direction: column; gap: 8px; }
+.document-nav .eyebrow { margin-bottom: 10px; }
+.document-nav a { padding: 9px 12px; border-radius: 3px; color: #596657; font-size: 13px; line-height: 1.4; text-decoration: none; }
+.document-nav a[aria-current="page"] { background: #e7ece2; color: #242a25; font-weight: 700; }
+.document-content { min-width: 0; padding: 38px 48px; background: #fffefa; border: 1px solid #e7e5dd; border-radius: 5px; line-height: 1.7; overflow-wrap: anywhere; }
+.document-content h1 { margin-top: 0; }
+.document-content h2 { margin-top: 1.5em; }
+.document-content a { color: #71634b; }
+.document-content li + li { margin-top: 6px; }
+.document-content pre { padding: 16px; overflow-x: auto; background: #f6f7f1; font-size: 13px; line-height: 1.5; }
+.document-content img { max-width: 100%; }
+
 @media (max-width: 700px) {
   .site-header { min-height: 68px; padding: 0 24px; }
-  .header-label { display: none; }
+  .site-nav { gap: 8px 14px; }
   .main { width: min(100% - 32px, 540px); padding-top: 34px; }
+  .documentation { display: block; }
+  .document-nav { margin-bottom: 24px; }
+  .document-content { padding: 28px 24px; }
   .card-top { padding: 32px 26px; flex-wrap: wrap; }
   .card-body { display: block; padding: 0 26px 30px; }
   .goal, .instructions { padding: 28px 0; }
