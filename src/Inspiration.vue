@@ -30,7 +30,9 @@ async function refresh() {
   try {
     issues.value = await getOpenIssues()
   } catch (err) {
-    error.value = err.message
+    error.value = err instanceof TypeError
+      ? 'GitHub konnte nicht erreicht werden. Bitte später erneut versuchen.'
+      : err.message
   } finally {
     loading.value = false
   }
@@ -86,8 +88,8 @@ onMounted(refresh)
               </li>
             </ul>
           </template>
-          <a href="#/project">Zur Projektübersicht</a>
         </template>
+        <a href="#/project">Zur Projektübersicht</a>
       </section>
       <section class="issue-card">
         <p class="section-number">04 / TECHNIK</p>

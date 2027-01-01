@@ -3,7 +3,7 @@ export function analyzeProject({ practice, documents, testFiles, issues }) {
     path,
     title: text.match(/^#\s+(.+)$/m)?.[1] || path,
     status: text.match(/\*\*Status:\*\*\s*([\s\S]*?)(?:\n\s*\n|$)/)?.[1].replace(/\s+/g, ' '),
-    openTopics: [...text.matchAll(/^##\s+(.+(?:offen|Offene Fragen|Noch zu klären).*)$/gmi)].map((match) => match[1]),
+    openTopics: [...text.matchAll(/^##\s+(.*(?:offen|noch zu klären).*)$/gmi)].map((match) => match[1]),
   }))
 
   let quote
