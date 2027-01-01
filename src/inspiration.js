@@ -8,7 +8,7 @@ export function analyzeProject({ practice, documents, testFiles, issues }) {
 
   let quote
   if (/fachlichen Prüfung/i.test(practice.status)) {
-    quote = '„Spiele die Übekarte mit der Gitarre: Welche kleine Veränderung macht aus dem Dreiklang eine eigene musikalische Phrase?“'
+    quote = '„Welche eigene kleine Melodie entsteht, wenn du das Arpeggio des A-Teils bis zur Septime spielst?“'
   } else if (!testFiles.length) {
     quote = '„Welcher erste automatisierte Test würde die wichtigste Funktion beim nächsten Schritt absichern?“'
   } else if (issues?.length) {

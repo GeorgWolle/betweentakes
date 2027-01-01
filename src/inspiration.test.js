@@ -13,7 +13,7 @@ test('wertet Dokumentstatus und offene Themen aus und priorisiert das musikalisc
   assert.equal(result.documentation[0].status, 'erster Entwurf.')
   assert.deepEqual(result.documentation[0].openTopics, ['Offene Fragen für das Review', 'Noch offen'])
   assert.equal(result.documentation[1].status, undefined)
-  assert.match(result.quote, /Gitarre/)
+  assert.match(result.quote, /A-Teils/)
 })
 
 test('schlägt ohne Tests einen ersten Test vor', () => {

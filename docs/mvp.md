@@ -4,6 +4,10 @@
 Entwurf. Die Projektleitung beurteilt sie später mit Gitarre musikalisch
 und spieltechnisch; bis dahin gilt das Review nicht als bestanden.
 
+Die aktuelle Karte enthält eine einzelne Anweisung zu den Arpeggios des
+A-Teils der Rhythm Changes. Die folgenden Vereinbarungen und
+Harmonieannahmen beschreiben den früheren Bridge-Entwurf.
+
 ## Ziel
 
 Einen interaktiven Übeablauf für den ersten eigenen Test ermöglichen:
