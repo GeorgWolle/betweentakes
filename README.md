@@ -17,5 +17,10 @@ und ihrer PR-Referenzen. Sie lädt öffentliche Daten direkt von GitHub; für
 unangemeldete Anfragen gelten GitHubs API-Limits. Eine PR-Referenz bedeutet
 nicht zwingend, dass der PR das Issue löst.
 
+Unter „Inspiration“ verbindet die App den Stand der Übekarte und der
+Dokumentation mit gefundenen Testdateien und offenen GitHub-Issues zu einem
+regelbasierten Denkanstoß. Die lokalen Daten entsprechen dem App-Build;
+GitHub-Daten werden live geladen. Es wird kein KI-Dienst aufgerufen.
+
 Open Source ist geplant. Die Lizenzen für Code und Inhalte sind noch nicht
 gewählt; bis dahin gelten die üblichen urheberrechtlichen Einschränkungen.

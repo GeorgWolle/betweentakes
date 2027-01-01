@@ -2,6 +2,13 @@
 import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import MarkdownIt from 'markdown-it'
 import ProjectOverview from './ProjectOverview.vue'
+import Inspiration from './Inspiration.vue'
+
+const practice = {
+  title: 'Upper Structures über Rhythm Changes?',
+  status: 'Entwurf zur fachlichen Prüfung',
+  goal: 'Höre und spiele Dur-Dreiklänge über den Dominantseptakkorden der Bridge. Entdecke dabei die Farben 9, ♯11 und 13 und nutze sie für eigene Linien.',
+}
 
 const sources = import.meta.glob(['/README.md', '/docs/**/*.md'], {
   eager: true,
@@ -16,6 +23,7 @@ const documents = Object.keys(sources).sort((a, b) => {
 const documentUrl = (path, fragment = '') => `#/docs${path.split('/').map(encodeURIComponent).join('/')}${fragment}`
 const hash = ref(window.location.hash)
 const isProject = computed(() => hash.value === '#/project')
+const isInspiration = computed(() => hash.value === '#/inspiration')
 const updateHash = () => { hash.value = window.location.hash }
 onMounted(() => window.addEventListener('hashchange', updateHash))
 onUnmounted(() => window.removeEventListener('hashchange', updateHash))
@@ -78,13 +86,15 @@ watch(route, async (current) => {
         <span>between takes</span>
       </a>
       <nav class="site-nav" aria-label="Hauptnavigation">
-        <a href="#/practice" :aria-current="!route && !isProject ? 'page' : undefined">Übekarte</a>
+        <a href="#/practice" :aria-current="!route && !isProject && !isInspiration ? 'page' : undefined">Übekarte</a>
         <a :href="documentUrl('/README.md')" :aria-current="route ? 'page' : undefined">Dokumentation</a>
         <a href="#/project" :aria-current="isProject ? 'page' : undefined">Projekt</a>
+        <a href="#/inspiration" :aria-current="isInspiration ? 'page' : undefined">Inspiration</a>
       </nav>
     </header>
 
     <ProjectOverview v-if="isProject" />
+    <Inspiration v-else-if="isInspiration" :practice="practice" :documents="sources" :document-url="documentUrl" />
     <main v-else-if="!route" id="main" class="main">
       <div class="intro">
         <p class="eyebrow"><span class="dot"></span> DEIN ÜBERAUM</p>
@@ -95,17 +105,17 @@ watch(route, async (current) => {
         <div class="card-top">
           <div>
             <p class="eyebrow card-label">ÜBEKARTE <span>/</span> PROTOTYP</p>
-            <h1 id="card-title">Upper Structures über Rhythm Changes?</h1>
+            <h1 id="card-title">{{ practice.title }}</h1>
             <p class="subtitle">Jazzgitarre · Bridge in B-Dur (international B♭)</p>
           </div>
-          <span class="status">Entwurf zur fachlichen Prüfung</span>
+          <span class="status">{{ practice.status }}</span>
         </div>
 
         <div class="card-body">
           <section class="goal" aria-labelledby="goal-title">
             <p class="section-number">01 <span>/</span> AUSRICHTUNG</p>
             <h2 id="goal-title">Übeziel</h2>
-            <p>Höre und spiele Dur-Dreiklänge über den Dominantseptakkorden der Bridge. Entdecke dabei die Farben 9, ♯11 und 13 und nutze sie für eigene Linien.</p>
+            <p>{{ practice.goal }}</p>
           </section>
 
           <section class="instructions" aria-labelledby="instructions-title">
