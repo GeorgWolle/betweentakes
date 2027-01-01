@@ -5,9 +5,9 @@ import ProjectOverview from './ProjectOverview.vue'
 import Inspiration from './Inspiration.vue'
 
 const practice = {
-  title: 'Upper Structures über Rhythm Changes?',
+  title: 'Spiele die Arpeggios des A-Teils der Rhythm Changes (B♭, G7, Cm, F7) bis zur Septime.',
   status: 'Entwurf zur fachlichen Prüfung',
-  goal: 'Höre und spiele Dur-Dreiklänge über den Dominantseptakkorden der Bridge. Entdecke dabei die Farben 9, ♯11 und 13 und nutze sie für eigene Linien.',
+  goal: 'Spiele die Arpeggios des A-Teils der Rhythm Changes (B♭, G7, Cm, F7) bis zur Septime.',
 }
 
 const sources = import.meta.glob(['/README.md', '/docs/**/*.md'], {
