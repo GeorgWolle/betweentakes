@@ -1,6 +1,7 @@
 <script setup>
 import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import MarkdownIt from 'markdown-it'
+import ProjectOverview from './ProjectOverview.vue'
 
 const sources = import.meta.glob(['/README.md', '/docs/**/*.md'], {
   eager: true,
@@ -14,6 +15,7 @@ const documents = Object.keys(sources).sort((a, b) => {
 })
 const documentUrl = (path, fragment = '') => `#/docs${path.split('/').map(encodeURIComponent).join('/')}${fragment}`
 const hash = ref(window.location.hash)
+const isProject = computed(() => hash.value === '#/project')
 const updateHash = () => { hash.value = window.location.hash }
 onMounted(() => window.addEventListener('hashchange', updateHash))
 onUnmounted(() => window.removeEventListener('hashchange', updateHash))
@@ -76,12 +78,14 @@ watch(route, async (current) => {
         <span>between takes</span>
       </a>
       <nav class="site-nav" aria-label="Hauptnavigation">
-        <a href="#/practice" :aria-current="!route ? 'page' : undefined">Übekarte</a>
+        <a href="#/practice" :aria-current="!route && !isProject ? 'page' : undefined">Übekarte</a>
         <a :href="documentUrl('/README.md')" :aria-current="route ? 'page' : undefined">Dokumentation</a>
+        <a href="#/project" :aria-current="isProject ? 'page' : undefined">Projekt</a>
       </nav>
     </header>
 
-    <main v-if="!route" id="main" class="main">
+    <ProjectOverview v-if="isProject" />
+    <main v-else-if="!route" id="main" class="main">
       <div class="intro">
         <p class="eyebrow"><span class="dot"></span> DEIN ÜBERAUM</p>
         <p class="intro-note">Ein Gedanke nach dem anderen.</p>

@@ -12,5 +12,10 @@ spätere Erweiterung.
 - [Erster Prototyp](docs/mvp.md)
 - [Entwicklung und Pull Requests](docs/development.md)
 
+Die App enthält unter „Projekt“ eine lesende Übersicht offener GitHub-Issues
+und ihrer PR-Referenzen. Sie lädt öffentliche Daten direkt von GitHub; für
+unangemeldete Anfragen gelten GitHubs API-Limits. Eine PR-Referenz bedeutet
+nicht zwingend, dass der PR das Issue löst.
+
 Open Source ist geplant. Die Lizenzen für Code und Inhalte sind noch nicht
 gewählt; bis dahin gelten die üblichen urheberrechtlichen Einschränkungen.
